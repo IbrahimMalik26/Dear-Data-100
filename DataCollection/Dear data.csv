@@ -1,0 +1,100 @@
+1,10/12/2026 11:14,>5mins late,On time,Tired,Listening to music
+2,10/13/2026 6:39,>5mins late,Early,Angry,Listening to music
+3,10/13/2026 6:57,>5mins late,On time,Happy,Listening to music
+4,10/13/2026 16:19,Walked,Early,Happy,Listening to music
+5,10/15/2026 11:42,On time,Early,Happy,Texting a friend
+6,10/15/2026 17:48,Walked,On time,Happy,Texting a friend
+7,10/16/2026 10:45,<5mins late,<5mins late,Happy,Reading a WebToon
+8,10/16/2026 16:06,>5mins late,>5mins late,Tired,Reading a WebToon
+9,10/19/2026 7:38,On time,On time,Tired,Listening to music
+10,10/19/2026 17:29,Walked,On time,Sad,Listening to music
+11,10/20/2026 7:58,>5mins late,Early,Sad,Listening to music
+12,10/20/2026 14:21,Walked,On time,Happy,Texting a friend
+13,10/22/2026 22:56,N/a,N/a,Tired,On a call
+14,10/22/2026 22:57,N/a,N/a,Happy,Listening to music
+15,10/23/2026 10:09,>5mins late,Early,Happy,Listening to music
+16,10/23/2026 15:50,Walked,>5mins late,Happy,Listening to music
+17,10/26/2026 7:18,Early,>5mins late,Tired,Texting a friend
+18,10/26/2026 17:23,Walked,On time,Tired,Texting a friend
+19,10/27/2026 7:12,>5mins late,Early,Tired,Listening to music
+20,10/27/2026 14:17,Walked,>5mins late,Happy,Listening to music
+21,10/28/2026 21:14,N/a,N/a,Happy,On a call
+22,10/28/2026 21:15,N/a,N/a,Happy,Texting a friend
+23,10/29/2026 22:18,N/a,N/a,Happy,On a call
+24,10/29/2026 22:18,N/a,N/a,Happy,On a call
+25,10/30/2026 10:45,On time,>5mins late,Sad,Listening to music
+27,10/30/2026 17:37,Walked,On time,Tired,Texting a friend
+28,11/2/2026 16:09,Walked,>5mins late,Tired,Listening to music
+29,11/2/2026 16:09,Walked,On time,Happy,Texting a friend
+30,11/20/2026 12:17,Walked,On time,Tired,Listening to music
+31,11/20/2026 12:17,Walked,>5mins late,Happy,Listening to music
+32,11/20/2026 12:18,N/a,N/a,Tired,On a call
+33,11/20/2026 12:18,N/a,N/a,Happy,Texting a friend
+34,11/20/2026 12:19,N/a,N/a,Happy,Texting a friend
+35,11/20/2026 12:19,N/a,N/a,Tired,Listening to music
+36,11/20/2026 12:20,Walked,>5mins late,Sad,Reading a WebToon
+37,11/20/2026 12:20,Walked,>5mins late,Tired,On a call
+38,11/20/2026 12:21,Walked,Early,Tired,Listening to music
+39,11/20/2026 12:21,Walked,>5mins late,Happy,Listening to music
+40,11/20/2026 12:22,Walked,Early,Happy,Listening to music
+41,11/20/2026 12:24,Walked,On time,Sad,Listening to music
+42,11/20/2026 12:24,N/a,N/a,Happy,Reading a WebToon
+43,11/20/2026 12:25,N/a,N/a,Happy,Texting a friend
+44,11/20/2026 12:25,N/a,N/a,Tired,On a call
+45,11/20/2026 12:25,N/a,N/a,Happy,On a call
+46,11/20/2026 12:25,Walked,>5mins late,Tired,Listening to music
+47,11/20/2026 12:25,Walked,Early,Happy,Listening to music
+48,11/20/2026 12:26,Walked,Early,Happy,Listening to music
+49,11/20/2026 12:27,Walked,On time,Happy,Listening to music
+50,11/20/2026 12:27,Walked,>5mins late,Angry,Reading a WebToon
+51,11/20/2026 12:28,Walked,Early,Happy,Listening to music
+52,11/20/2026 12:28,N/a,N/a,Happy,Texting a friend
+53,11/20/2026 12:28,N/a,N/a,Angry,On a call
+54,11/20/2026 12:28,N/a,N/a,Tired,Listening to music
+55,11/20/2026 12:29,N/a,N/a,Tired,On a call
+56,11/20/2026 12:29,Walked,Early,Happy,On a call
+57,11/20/2026 15:08,Walked,Early,Happy,Listening to music
+58,11/24/2026 15:17,Walked,Early,Happy,Listening to music
+59,11/24/2026 15:17,Walked,>5mins late,Sad,Listening to music
+60,11/24/2026 15:31,Walked,Early,Happy,Listening to music
+61,11/24/2026 15:31,Walked,<5mins late,Tired,Listening to music
+62,11/26/2026 7:42,On time,<5mins late,Tired,Listening to music
+63,11/26/2026 17:36,Walked,On time,Happy,Texting a friend
+64,11/27/2026 8:05,Early,On time,Happy,Reading a WebToon
+65,11/27/2026 16:58,Walked,<5mins late,Tired,Listening to music
+66,11/30/2026 7:51,>5mins late,On time,Happy,Listening to music
+67,11/30/2026 17:22,Walked,Early,Happy,On a call
+68,12/7/2026 7:46,On time,>5mins late,Sad,Listening to music
+69,12/7/2026 17:41,Walked,>5mins late,Sad,Texting a friend
+70,12/8/2026 7:39,Early,On time,Happy,Listening to music
+71,12/8/2026 17:29,Walked,<5mins late,Happy,Reading a WebToon
+72,12/9/2026 7:38,On time,On time,Happy,Listening to music
+73,12/9/2026 17:18,Early,On time,Happy,Texting a friend
+74,12/10/2026 7:42,Early,<5mins late,Happy,Reading a WebToon
+75,12/10/2026 17:32,Walked,On time,Tired,Listening to music
+76,12/11/2026 7:51,>5mins late,>5mins late,Angry,Texting a friend
+77,12/11/2026 17:46,Walked,<5mins late,Tired,Listening to music
+78,12/14/2026 7:46,On time,Early,Happy,Listening to music
+79,12/14/2026 17:25,On time,On time,Happy,On a call
+80,12/15/2026 7:34,<5mins late,On time,Sad,Listening to music
+81,12/15/2026 17:41,Walked,>5mins late,Tired,Reading a WebToon
+82,12/16/2026 7:55,Early,On time,Tired,On a call
+83,12/16/2026 17:12,Walked,Early,Happy,Listening to music
+84,12/17/2026 7:41,On time,<5mins late,Happy,Listening to music
+85,12/17/2026 17:37,Walked,On time,Tired,Listening to music
+86,12/18/2026 7:49,>5mins late,On time,Angry,Listening to music
+87,12/18/2026 17:54,Walked,<5mins late,Happy,Listening to music
+88,12/21/2026 7:36,<5mins late,On time,Tired,Reading a WebToon
+89,12/21/2026 17:29,Early,On time,Happy,Listening to music
+90,12/22/2026 7:44,On time,On time,Happy,Listening to music
+91,12/22/2026 17:43,Walked,Early,Happy,Listening to music
+92,12/23/2026 7:52,>5mins late,<5mins late,Sad,On a call
+93,12/23/2026 17:16,Walked,On time,Tired,Listening to music
+94,12/24/2026 7:39,Early,On time,Happy,Reading a WebToon
+95,12/24/2026 17:35,Walked,>5mins late,Tired,Texting a friend
+96,12/25/2026 7:47,On time,<5mins late,Tired,Listening to music
+97,12/25/2026 17:48,Walked,On time,Happy,Reading a WebToon
+98,12/28/2026 7:33,<5mins late,>5mins late,Angry,Reading a WebToon
+99,12/28/2026 17:22,Walked,On time,Tired,Listening to music
+100,12/29/2026 7:50,On time,Early,Happy,Listening to music
+101,12/29/2026 17:39,Walked,On time,Happy,Reading a WebToon
